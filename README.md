@@ -35,6 +35,7 @@ Set `args['dataset']` in both `tea/config.py` and `stu/config.py` for the implem
 | --- | --- |
 | `ngsim` | `Datasets/ngsim_processed/` |
 | `highd` | `Datasets/highd_processed/` |
+
 Both loaders expect `TrainSet.mat` and `TestSet.mat` containing `traj` and `tracks` in the corresponding dataset format.
 
 ### NGSIM
