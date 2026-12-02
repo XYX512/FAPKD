@@ -71,7 +71,6 @@ python FAPKD_WSiP/stu/train.py
 ## Evaluation
 
 ```bash
-python FAPKD_STDAN/tea/test.py
 python FAPKD_STDAN/stu/test.py
 python FAPKD_WSiP/stu/test.py
 ```
