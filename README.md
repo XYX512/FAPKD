@@ -8,7 +8,7 @@ The official implementation of “Seeing Beyond the Present: A Future-Aware Priv
 | --- | --- |
 | [FAPKD_STDAN](FAPKD_STDAN/) | Teacher and student implementations for STDAN |
 | [FAPKD_WSiP](FAPKD_WSiP/) | Teacher and student implementations for WSiP |
-| [NGSIM_preprocess_for_FAPKD.m](NGSIM_preprocess_for_FAPKD.m) | MATLAB script for preparing NGSIM |
+| [NGSIM_preprocess_for_FAPKD.m](Datasets/NGSIM_preprocess_for_FAPKD.m) | MATLAB script for preparing NGSIM |
 | `Datasets/` | Local directory for processed data |
 
 Each implementation has a `tea/` directory for the teacher and a `stu/` directory for the student. Each directory has its own `config.py`, `train.py`, and `test.py`.
