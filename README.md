@@ -32,7 +32,7 @@ python -m pip install matplotlib
 Set `args['dataset']` in both `tea/config.py` and `stu/config.py` for the implementation you use. The default is `ngsim`.
 
 | `args['dataset']` | Processed directory |
-| --- | --- | --- |
+| --- | --- |
 | `ngsim` | `Datasets/ngsim_processed/` |
 | `highd` | `Datasets/highd_processed/` |
 Both loaders expect `TrainSet.mat` and `TestSet.mat` containing `traj` and `tracks` in the corresponding dataset format.
